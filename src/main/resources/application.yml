@@ -1,0 +1,16 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5434/finance
+    username: finance
+    password: finance
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    open-in-view: false
+    show-sql: true
+    hibernate:
+      ddl-auto: validate # Deixa o Flyway criar as tabelas, o Hibernate só valida
+
+  flyway:
+    enabled: true
+    baseline-on-migrate: true # Ajuda se o banco já tiver coisas (segurança)

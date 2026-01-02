@@ -1,0 +1,16 @@
+version: '3.8' # Pode manter a versão que estava
+services:
+  db:
+    image: postgres:16
+    container_name: finance_db
+    environment:
+      POSTGRES_DB: finance
+      POSTGRES_USER: finance
+      POSTGRES_PASSWORD: finance
+    ports:
+      - "5434:5432"
+    volumes:
+      - finance_pg:/var/lib/postgresql/data
+
+volumes:
+  finance_pg:
